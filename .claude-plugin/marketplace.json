@@ -1,0 +1,11 @@
+{
+  "name": "pkv-cowork-plugins",
+  "owner": { "name": "hungrybrownguy" },
+  "plugins": [
+    {
+      "name": "tradingview-dossier",
+      "source": "./tradingview-dossier",
+      "description": "Generate TradingView chart embeds for Notion dossiers"
+    }
+  ]
+}
