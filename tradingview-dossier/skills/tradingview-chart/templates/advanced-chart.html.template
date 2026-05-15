@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Advanced Chart - {{TICKER}}</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #ffffff; }
+    .tradingview-widget-container { height: 100%; width: 100%; }
+  </style>
+</head>
+<body>
+  <div class="tradingview-widget-container">
+    <div id="tradingview_chart" class="tradingview-widget-container__widget"></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+    {
+      "autosize": true,
+      "symbol": "{{EXCHANGE}}:{{TICKER}}",
+      "interval": "{{INTERVAL}}",
+      "timezone": "America/Chicago",
+      "theme": "light",
+      "style": "1",
+      "locale": "en",
+      "withdateranges": true,
+      "hide_side_toolbar": false,
+      "allow_symbol_change": true,
+      "save_image": true,
+      "calendar": false,
+      "studies": {{STUDIES_JSON}},
+      "support_host": "https://www.tradingview.com"
+    }
+    </script>
+  </div>
+</body>
+</html>
