@@ -1,0 +1,7 @@
+{
+     "name": "tradingview-dossier",
+     "version": "0.1.0",
+     "description": "Generate TradingView chart embeds for PKV Market Entity Dossiers in Notion.",
+     "author": "Pirate King Ventures",
+     "homepage": "https://github.com/hungrybrownguy/pkv-cowork-plugins"
+   }
